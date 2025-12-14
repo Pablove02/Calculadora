@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Python</title>
+    <style>
+        
+        body { 
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+            background-color: #f0f2f5; 
+         }
+
+        .calculadora {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px #0000001a;
+            width: 300px;
+         }
+
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px; 
+        }
+
+        button{ 
+            background-color: #007bff;
+            color: white; 
+            cursor: pointer; 
+            font-weight: bold; 
+        }
+
+        button:hover { 
+            background-color: #0056b3;
+         }
+
+        .pantalla { 
+            background-color: #222; 
+            color: #0f0; 
+            padding: 15px; 
+            font-size: 1.5em; 
+            text-align: right; 
+            border-radius: 5px;
+            margin-bottom: 10px; 
+            min-height: 30px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="calculadora">
+    <div class="pantalla">
+        {{ resultado }}
+    </div>
+
+    <form method="POST">
+        <input type="number" name="num1" placeholder="Primer número" required>
+        <input type="number" name="num2" placeholder="Segundo número" required>
+        
+        <select name="operacion">
+            <option value="suma">Sumar (+)</option>
+            <option value="resta">Restar (-)</option>
+            <option value="multi">Multiplicar (*)</option>
+            <option value="divi">Dividir (/)</option>
+        </select>
+        
+        <button type="submit">Calcular</button>
+    </form>
+</div>
+
+</body>
+</html>
